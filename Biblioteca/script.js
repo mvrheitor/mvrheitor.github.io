@@ -18,6 +18,8 @@ const books = [
     { title: "O Que Todo Corpo Fala", href: "Livros/O_que_todo_corpo_fala_Joe_Navarro.pdf" },
     { title: "O Corpo Fala", href: "Livros/O_Corpo_Fala_Pierre_Weil.pdf" },
     { title: "A Arte e a Ciência de Memorizar Tudo (Moonwalking with Einstein)", href: "Livros/A Arte e a Ciência de Memorizar Tudo (Moonwalking with Einstein).pdf" },
+    { title: "O Rei dos Dividendos", href: "Livros/O Rei dos Dividendos - Luiz Barsi Filho.pdf" },
+    { title: "Psicocibernética", href: "Livros/ilide.info-psicocibernetica-maxwell-maltz-z-library-1-pr_a11a27187c915f61897ef91eddda85c3.pdf" },
 ];
 
 const normalize = (text) =>
